@@ -1,0 +1,17 @@
+name: as_sonic_engine
+description: Source-agnostic Flutter audio engine with queue, caching, and background controls — Powered by AS Music.
+version: 1.0.0
+repository: https://github.com/almahisakuna-dev/as_sonic_engine
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
