@@ -1,5 +1,5 @@
-## 1.0.0
+## 1.1.0
 
-- Initial release of `as_sonic_engine` (Powered by AS Music).
-- Added `AsSonicEngine` entry point, `SonicEngineConfig`, and request header helpers.
-- Added `API_TERMS.md` for future API key and engine usage guidelines.
+- Package the existing AS Sonic Engine source as a reusable Flutter library.
+- Add public exports, default initialization without an app asset, configurable notification metadata and Git distribution documentation.
+- Separate native cache implementation from web builds; add package checks and usage example.

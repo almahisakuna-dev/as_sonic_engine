@@ -1,6 +1,3 @@
-# AS Music API & Engine Terms
+# API terms
 
-- `as_sonic_engine` is open-source under the MIT License for local audio or authorized URLs.
-- Access to future AS Music APIs, streams, or developer keys requires using `as_sonic_engine` (or an explicitly authorized client) along with server-side key validation.
-- Never commit API keys, secrets, or tokens to public repositories.
-- Payment and subscription flows integrated around this engine must remain transparent, secure, and free of interest (riba/sudi).
+AS Sonic Engine is branded as AS Sonic Engine — Powered by AS Music. This package does not provide a music catalog, hosting, content rights, authentication or a streaming service. Integrators must obtain permission for audio and artwork and comply with platform and content-provider terms. No license to third-party content is included. See LICENSE for package rights. Do not embed secrets in client code; use your own backend for authorized URLs. This document is not an API service agreement.

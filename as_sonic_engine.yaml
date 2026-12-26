@@ -1,0 +1,29 @@
+engine:
+  name: AS Sonic Engine
+  version: 1.0.0
+  log_level: debug
+platforms:
+  android: true
+  web: true
+playback:
+  autoplay: false
+  background_playback: true
+  default_volume: 1.0
+  default_speed: 1.0
+  crossfade: false
+  preload_next: false
+queue:
+  enabled: true
+  shuffle: false
+  repeat: off
+cache:
+  enabled: true
+  offline_playback: true
+  max_cache_bytes: 536870912
+notification:
+  enabled: true
+  controls: [previous, play_pause, next]
+error_handling:
+  retry_enabled: true
+  max_retries: 2
+  retry_delay_ms: 700

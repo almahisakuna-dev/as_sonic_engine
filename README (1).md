@@ -1,0 +1,1 @@
+Copy main.dart into lib/main.dart of a Flutter app with this package as a dependency. Run with --dart-define=AUDIO_URL=https://your-host/authorized-audio.mp3. Background playback is disabled in this demo.
