@@ -1,4 +1,4 @@
-import '../models/sonic_track.dart';
+import 'sonic_track.dart';
 class SonicQueue {
  final List<SonicTrack> _items=[];
  List<SonicTrack> get items=>List.unmodifiable(_items);

@@ -1,7 +1,7 @@
 import 'package:audio_service/audio_service.dart';
 
-import '../models/sonic_playback_status.dart';
-import '../models/sonic_track.dart';
+import 'sonic_playback_status.dart';
+import 'sonic_track.dart';
 import 'sonic_media_item.dart';
 
 class SonicAudioHandler extends BaseAudioHandler with QueueHandler, SeekHandler {

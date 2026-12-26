@@ -1,7 +1,7 @@
 import 'package:audio_service/audio_service.dart';
 import 'package:flutter/foundation.dart';
 
-import '../player/sonic_audio_handler.dart';
+import 'sonic_audio_handler.dart';
 import 'sonic_engine_config.dart';
 
 class SonicEngineInitializer {

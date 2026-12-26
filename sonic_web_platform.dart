@@ -1,6 +1,6 @@
 import 'package:just_audio/just_audio.dart';
-import '../models/sonic_track.dart';
-import '../utils/sonic_url_validator.dart';
+import 'sonic_track.dart';
+import 'sonic_url_validator.dart';
 import 'sonic_platform_interface.dart';
 class SonicWebPlatform implements SonicPlatformInterface {
  final AudioPlayer _player=AudioPlayer();

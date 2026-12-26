@@ -2,8 +2,8 @@ import 'sonic_engine_config.dart';
 import 'sonic_engine_factory.dart';
 import 'sonic_engine_state.dart';
 import 'sonic_engine_initializer.dart';
-import '../player/sonic_player.dart';
-import '../player/sonic_audio_handler.dart';
+import 'sonic_player.dart';
+import 'sonic_audio_handler.dart';
 
 class SonicEngine {
   SonicEngine._(this.config, this.state, this.player, this.handler);

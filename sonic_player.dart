@@ -1,14 +1,14 @@
 import 'dart:async';
 
-import '../core/sonic_engine_config.dart';
-import '../core/sonic_engine_state.dart';
-import '../events/sonic_engine_errors.dart';
-import '../models/sonic_track.dart';
-import '../models/sonic_playback_status.dart';
-import '../platform/sonic_platform_interface.dart';
-import '../queue/sonic_queue_manager.dart';
-import '../utils/sonic_logger.dart';
-import '../utils/sonic_retry_policy.dart';
+import 'sonic_engine_config.dart';
+import 'sonic_engine_state.dart';
+import 'sonic_engine_errors.dart';
+import 'sonic_track.dart';
+import 'sonic_playback_status.dart';
+import 'sonic_platform_interface.dart';
+import 'sonic_queue_manager.dart';
+import 'sonic_logger.dart';
+import 'sonic_retry_policy.dart';
 import 'sonic_audio_handler.dart';
 
 class SonicPlayer {
